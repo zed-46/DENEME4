@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Benimle Çıkar mısın?</title>
+  <style>
+    body {
+      font-family: 'Comic Sans MS', cursive;
+      background-color: #ffe6f0;
+      text-align: center;
+      margin-top: 100px;
+    }
+    h1 {
+      color: #ff3399;
+    }
+    #buttons {
+      margin-top: 40px;
+    }
+    button {
+      font-size: 20px;
+      padding: 15px 30px;
+      margin: 20px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    #yesBtn {
+      background-color: #66ff99;
+    }
+    #noBtn {
+      background-color: #ff6666;
+      position: absolute;
+    }
+    #message {
+      margin-top: 50px;
+      font-size: 24px;
+      color: #cc0066;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Benimle çıkar mısın? 💖</h1>
+
+  <div id="buttons">
+    <button id="yesBtn">Evet 😍</button>
+    <button id="noBtn">Hayır 🙈</button>
+  </div>
+
+  <div id="message">Yaa! Çok mutluyum! 💞🥰</div>
+
+  <script>
+    const noBtn = document.getElementById('noBtn');
+    const yesBtn = document.getElementById('yesBtn');
+    const message = document.getElementById('message');
+
+    yesBtn.addEventListener('click', () => {
+      message.style.display = 'block';
+    });
+
+    noBtn.addEventListener('mouseover', () => {
+      const x = Math.floor(Math.random() * (window.innerWidth - 100));
+      const y = Math.floor(Math.random() * (window.innerHeight - 100));
+      noBtn.style.left = `${x}px`;
+      noBtn.style.top = `${y}px`;
+    });
+  </script>
+
+</body>
+</html>
